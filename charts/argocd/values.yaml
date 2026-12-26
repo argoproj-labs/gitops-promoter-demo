@@ -38,7 +38,7 @@ argo-cd:
     # Versions: Renovate — github-releases argoproj-labs/gitops-promoter (URLs below) + docker quay.io/argoprojlabs/argocd-extension-installer (image). Not the gitops-promoter Helm chart.
     initContainers:
       - name: extension-gitops-promoter
-        image: quay.io/argoprojlabs/argocd-extension-installer:v1.1.0@sha256:6cc786ba4dc96ba81d5010fbf92adabef15aff89753a55e22b8d829cd8b6e2a8
+        image: quay.io/argoprojlabs/argocd-extension-installer:v1.1.1@sha256:d2e9ab59edf0b951e08500ab92310b39394c21f4c7e8926ee8431b38ea24e189
         env:
           - name: EXTENSION_NAME
             value: gitops-promoter
